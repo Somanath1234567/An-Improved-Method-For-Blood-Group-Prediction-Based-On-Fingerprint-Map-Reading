@@ -1,0 +1,2 @@
+# An-Improved-Method-For-Blood-Group-Prediction-Based-On-Fingerprint-Map-Reading
+This project applies deep learning to predict blood groups from fingerprint images, offering a non-invasive, rapid, and cost-effective alternative to traditional methods. Using Convolutional Neural Networks (CNN), fingerprint patterns are analyzed and classified into blood groups (A, B, AB, O) with efficiency and accuracy.
